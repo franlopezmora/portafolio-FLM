@@ -15,7 +15,6 @@ export const projects = [
       { ES: "Reservas", EN: "Reservations" },
       { ES: "Pagos", EN: "Payments" },
     ],
-    href: "https://pique.ar/",
     updated: true,
   },
   {

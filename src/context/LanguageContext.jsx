@@ -24,7 +24,7 @@ const translations = {
         description: "Trabajo en el Sistema de Gestión Electoral con Java, Struts, EJB, WildFly/JBoss, Oracle, Maven e Hibernate/JPA. Desarrollo validaciones y cambios solicitados por clientes, reviso código y preparo despliegues a testing."
       },
       labsis: {
-        period: "Junio 2024 - Mayo 2025",
+        period: "Junio 2024 - Julio 2025",
         title: "Operador de Redes",
         company: "LABSIS",
         description: "Operación y mantenimiento de infraestructura de red sísmica. Administración de servidores Linux, contenedores Docker y servicios en AWS. Monitoreo y resolución de incidencias técnicas."
@@ -197,7 +197,7 @@ const translations = {
         description: "I work on the Electoral Management System with Java, Struts, EJB, WildFly/JBoss, Oracle, Maven and Hibernate/JPA. I build validations and client-requested changes, review code and prepare testing deployments."
       },
       labsis: {
-        period: "June 2024 - May 2025",
+        period: "June 2024 - July 2025",
         title: "Network Operator",
         company: "LABSIS",
         description: "Operation and maintenance of seismic network infrastructure. Linux server administration, Docker containers and AWS services. Monitoring and technical incident resolution."

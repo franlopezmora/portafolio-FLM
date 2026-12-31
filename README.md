@@ -6,7 +6,7 @@ La aplicación presenta proyectos, experiencia profesional, ensayos técnicos en
 
 ## Proyectos destacados
 
-- **Pique**: proyecto principal de producto y startup. SaaS multi-club para reservas, agenda, clientes, caja, pagos, dashboards, clases, profesores, stock, POS básico y operaciones del club. Sitio público: [pique.ar](https://pique.ar/).
+- **Pique**: proyecto principal de producto y startup. SaaS multi-club para reservas, agenda, clientes, caja, pagos, dashboards, clases, profesores, stock, POS básico y operaciones del club.
 - **SGE — Sistema de Gestión Electoral**: experiencia profesional full-stack con Java, Struts, EJB, WildFly/JBoss, Oracle, Maven e Hibernate/JPA.
 - **Calip Backoffice**: backoffice privado orientado a ventas, inventario, pagos, caja y dashboards administrativos, acompañado por una [web pública](https://calip-backoffice-storefront.vercel.app/).
 - **CRUMA**: producto web para planificar horarios universitarios y resolver conflictos de materias y correlativas.
